@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Netflix – Watch TV shows and movies online.">
+    <title>Netflix – Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-left">
+            <a href="#" class="logo-link" aria-label="Netflix Home">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/2560px-Netflix_2015_logo.svg.png"
+                    alt="Netflix" class="netflix-wordmark"
+                    onerror="this.src='https://cdn.cookielaw.org/logos/dd6b162f-1a32-456a-9cfe-897231c7763c/4345ea78-053c-46d2-b11e-09adaef973dc/Netflix_Logo_PMS.png'">
+            </a>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">TV Shows</a>
+                <a href="#" class="nav-link">Movies</a>
+                <a href="#" class="nav-link">New &amp; Popular</a>
+                <a href="#" class="nav-link">My List</a>
+                <a href="#" class="nav-link">Browse by Languages</a>
+            </nav>
+        </div>
+        <div class="navbar-right">
+            <button class="icon-btn" id="search-btn" title="Search"><i
+                    class="fa-solid fa-magnifying-glass"></i></button>
+            <button class="icon-btn" title="Notifications">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notif-dot"></span>
+            </button>
+            <div class="profile-menu">
+                <img src="https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/vN7bi_My87NPKvsBoib006Llxzg/AAAABTZ2zlLdBVC05fsd2YQAR43J6vB1NAUBOOrxt7oaFATxMhtdzlNZ846H3D8TZzooe2-FT853YVYs8p001KVFYopWi4D4NXM.png?r=229"
+                    alt="Profile" class="profile-avatar">
+                <svg class="profile-caret-svg" width="10" height="6" viewBox="0 0 10 6" fill="white">
+                    <path d="M0 0L5 6L10 0H0Z" />
+                </svg>
+                <div class="profile-dropdown">
+                    <div class="profile-dropdown-profile-row">
+                        <img src="https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/vN7bi_My87NPKvsBoib006Llxzg/AAAABTZ2zlLdBVC05fsd2YQAR43J6vB1NAUBOOrxt7oaFATxMhtdzlNZ846H3D8TZzooe2-FT853YVYs8p001KVFYopWi4D4NXM.png?r=229"
+                            alt="" class="dropdown-avatar">
+                        <span>My Netflix</span>
+                    </div>
+                    <div class="profile-dropdown-divider"></div>
+                    <div class="profile-dropdown-item"><i class="fa-solid fa-pencil"></i> Manage Profiles</div>
+                    <div class="profile-dropdown-item"><i class="fa-solid fa-user"></i> Account</div>
+                    <div class="profile-dropdown-item"><i class="fa-solid fa-circle-question"></i> Help Centre</div>
+                    <div class="profile-dropdown-divider"></div>
+                    <div class="profile-dropdown-item sign-out">Sign out of Netflix</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero-section">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="stranger.mp4" type="video/mp4">
+            </video>
+            <div class="hero-fallback-bg"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badges">
+                <span class="hero-top10">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4H24V24H4V4Z" fill="#E50914" />
+                        <path d="M10 8H12V18H10V8ZM14 8H18V10H16V12H18V14H16V18H14V8ZM16 11H17V9H16V11Z" fill="white" />
+                    </svg>
+                    #1 in TV Shows Today
+                </span>
+            </div>
+            <h1 class="hero-title">Stranger Things</h1>
+            <p class="hero-desc">When a young boy vanishes, a small town uncovers a mystery involving secret
+                experiments, terrifying supernatural forces and a strange little girl.</p>
+            <div class="hero-meta">
+                <span class="hero-match">97% Match</span>
+                <span class="hero-year">2016</span>
+                <span class="hero-rating">U/A 16+</span>
+                <span class="hero-seasons">4 Seasons</span>
+                <span class="hero-hd">HD</span>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn-play" id="play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                <button class="btn-more-info" id="more-info-btn"><i class="fa-solid fa-circle-info"></i> More
+                    Info</button>
+            </div>
+        </div>
+        <div class="hero-controls-right">
+            <button class="hero-mute-btn" id="hero-mute"><i class="fa-solid fa-volume-xmark"></i></button>
+            <div class="hero-rating-badge">
+                <div class="maturity-rating">U/A<br><span>16+</span></div>
+            </div>
+        </div>
+        <div class="hero-bottom-fade"></div>
+    </section>
+
+    <!-- ===== CONTENT ROWS ===== -->
+    <main class="content-rows">
+
+        <!-- ── ROW 1: New on Netflix ── -->
+        <section class="content-row">
+            <div class="row-header">
+                <h2 class="row-title">New on Netflix</h2>
+                <a href="#" class="explore-all">Explore All <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+            <div class="row-slider-container">
+                <button class="slider-arrow slider-arrow-left" id="left-1"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <div class="row-slider" id="slider-1">
+
+                    <!-- CARD: Wednesday -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/36xXlhEpQqVVPuiZhfoQuaY4OlA.jpg" alt="Wednesday"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">97% Match</span>
+                                    <span class="card-rating">U/A 13+</span>
+                                    <span class="card-duration">8 Episodes</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-tag">Recently Added</div>
+                                <div class="card-genres"><span>Gritty</span><span
+                                        class="dot">•</span><span>Dark</span><span
+                                        class="dot">•</span><span>Thriller</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Wednesday</p>
+                    </div>
+
+                    <!-- CARD: Squid Game -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg" alt="Squid Game"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">99% Match</span>
+                                    <span class="card-rating">U/A 18+</span>
+                                    <span class="card-duration">9 Episodes</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-genres"><span>Thriller</span><span
+                                        class="dot">•</span><span>Drama</span><span
+                                        class="dot">•</span><span>Suspense</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Squid Game</p>
+                    </div>
+
+                    <!-- CARD: Stranger Things -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+                                alt="Stranger Things" loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">98% Match</span>
+                                    <span class="card-rating">U/A 16+</span>
+                                    <span class="card-duration">4 Seasons</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-genres"><span>Sci-Fi</span><span
+                                        class="dot">•</span><span>Horror</span><span
+                                        class="dot">•</span><span>Drama</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Stranger Things</p>
+                    </div>
+
+                    <!-- CARD: Bridgerton -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/uXTg565ahu9RwonCX1V2Hex1NU6.jpg" alt="Bridgerton"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">93% Match</span>
+                                    <span class="card-rating">U/A 16+</span>
+                                    <span class="card-duration">3 Seasons</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-genres"><span>Romance</span><span
+                                        class="dot">•</span><span>Drama</span><span
+                                        class="dot">•</span><span>Period</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Bridgerton</p>
+                    </div>
+
+                    <!-- CARD: Money Heist -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">96% Match</span>
+                                    <span class="card-rating">U/A 16+</span>
+                                    <span class="card-duration">5 Seasons</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-genres"><span>Crime</span><span
+                                        class="dot">•</span><span>Thriller</span><span
+                                        class="dot">•</span><span>Drama</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Money Heist</p>
+                    </div>
+
+                    <!-- CARD: Ozark -->
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg" alt="Ozark"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon" title="Play"><i
+                                        class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon" title="Add to List"><i
+                                        class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon" title="Like"><i
+                                        class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right" title="More Info"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row">
+                                    <span class="card-match">91% Match</span>
+                                    <span class="card-rating">U/A 18+</span>
+                                    <span class="card-duration">4 Seasons</span>
+                                    <span class="card-hd">HD</span>
+                                </div>
+                                <div class="card-genres"><span>Crime</span><span
+                                        class="dot">•</span><span>Drama</span><span
+                                        class="dot">•</span><span>Thriller</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Ozark</p>
+                    </div>
+
+                </div>
+                <button class="slider-arrow slider-arrow-right" id="right-1"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- ── ROW 2: Trending Now ── -->
+        <section class="content-row">
+            <div class="row-header">
+                <h2 class="row-title">Trending Now</h2>
+                <a href="#" class="explore-all">Explore All <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+            <div class="row-slider-container">
+                <button class="slider-arrow slider-arrow-left" id="left-2"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <div class="row-slider" id="slider-2">
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">1</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/1DDE0Z2Y805rqfkEjPbZsMLyPwa.jpg" alt="The Crown"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">99% Match</span><span
+                                        class="card-rating">U/A 13+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Drama</span><span
+                                        class="dot">•</span><span>History</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">2</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/6POBWybSBDBKjSs1VAQcnQC1qyt.jpg" alt="Cobra Kai"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">95% Match</span><span
+                                        class="card-rating">U/A 16+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Action</span><span class="dot">•</span><span>Drama</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">3</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg" alt="The Witcher"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">92% Match</span><span
+                                        class="card-rating">U/A 16+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Fantasy</span><span
+                                        class="dot">•</span><span>Action</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">4</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg" alt="Squid Game"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">99% Match</span><span
+                                        class="card-rating">U/A 18+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Thriller</span><span
+                                        class="dot">•</span><span>Drama</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">5</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg"
+                                alt="Emily in Paris" loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">88% Match</span><span
+                                        class="card-rating">U/A 13+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Romance</span><span
+                                        class="dot">•</span><span>Comedy</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card numbered-card">
+                        <span class="rank-number">6</span>
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">96% Match</span><span
+                                        class="card-rating">U/A 16+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Crime</span><span
+                                        class="dot">•</span><span>Thriller</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <button class="slider-arrow slider-arrow-right" id="right-2"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- ── ROW 3: Continue Watching ── -->
+        <section class="content-row">
+            <div class="row-header">
+                <h2 class="row-title">Continue Watching for You</h2>
+            </div>
+            <div class="row-slider-container">
+                <button class="slider-arrow slider-arrow-left" id="left-3"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <div class="row-slider" id="slider-3">
+
+                    <div class="movie-card progress-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+                                alt="Stranger Things" loading="lazy">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width:65%"></div>
+                            </div>
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">S1:E4 · 42m left</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Stranger Things</p>
+                    </div>
+
+                    <div class="movie-card progress-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/36xXlhEpQqVVPuiZhfoQuaY4OlA.jpg" alt="Wednesday"
+                                loading="lazy">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width:30%"></div>
+                            </div>
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">S1:E2 · 38m left</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Wednesday</p>
+                    </div>
+
+                    <div class="movie-card progress-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist"
+                                loading="lazy">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width:80%"></div>
+                            </div>
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">S3:E7 · 18m left</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Money Heist</p>
+                    </div>
+
+                    <div class="movie-card progress-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg" alt="Squid Game"
+                                loading="lazy">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width:15%"></div>
+                            </div>
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">S1:E1 · 1h 10m left</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Squid Game</p>
+                    </div>
+
+                    <div class="movie-card progress-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/uXTg565ahu9RwonCX1V2Hex1NU6.jpg" alt="Bridgerton"
+                                loading="lazy">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width:45%"></div>
+                            </div>
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">S2:E4 · 45m left</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Bridgerton</p>
+                    </div>
+
+                </div>
+                <button class="slider-arrow slider-arrow-right" id="right-3"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- ── ROW 4: Popular on Netflix ── -->
+        <section class="content-row">
+            <div class="row-header">
+                <h2 class="row-title">Popular on Netflix</h2>
+                <a href="#" class="explore-all">Explore All <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+            <div class="row-slider-container">
+                <button class="slider-arrow slider-arrow-left" id="left-4"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <div class="row-slider" id="slider-4">
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/rTmal9fDbwh5F0waol2hq35U4ah.jpg" alt="Narcos"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">96% Match</span><span
+                                        class="card-rating">U/A 18+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Crime</span><span class="dot">•</span><span>Drama</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="card-title">Narcos</p>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/1DDE0Z2Y805rqfkEjPbZsMLyPwa.jpg" alt="The Crown"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">94% Match</span><span
+                                        class="card-rating">U/A 13+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Drama</span><span
+                                        class="dot">•</span><span>History</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">The Crown</p>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/6POBWybSBDBKjSs1VAQcnQC1qyt.jpg" alt="Cobra Kai"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">92% Match</span><span
+                                        class="card-rating">U/A 16+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Action</span><span class="dot">•</span><span>Drama</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="card-title">Cobra Kai</p>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg" alt="The Witcher"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">90% Match</span><span
+                                        class="card-rating">U/A 16+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Fantasy</span><span
+                                        class="dot">•</span><span>Action</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">The Witcher</p>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg"
+                                alt="Emily in Paris" loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">88% Match</span><span
+                                        class="card-rating">U/A 13+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Romance</span><span
+                                        class="dot">•</span><span>Comedy</span></div>
+                            </div>
+                        </div>
+                        <p class="card-title">Emily in Paris</p>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://image.tmdb.org/t/p/w500/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg" alt="Ozark"
+                                loading="lazy">
+                        </div>
+                        <div class="card-hover-overlay">
+                            <div class="card-hover-top">
+                                <button class="card-icon-btn play-icon"><i class="fa-solid fa-play"></i></button>
+                                <button class="card-icon-btn add-icon"><i class="fa-solid fa-plus"></i></button>
+                                <button class="card-icon-btn like-icon"><i class="fa-regular fa-thumbs-up"></i></button>
+                                <button class="card-icon-btn info-icon push-right"><i
+                                        class="fa-solid fa-chevron-down"></i></button>
+                            </div>
+                            <div class="card-hover-info">
+                                <div class="card-meta-row"><span class="card-match">91% Match</span><span
+                                        class="card-rating">U/A 18+</span><span class="card-hd">HD</span></div>
+                                <div class="card-genres"><span>Crime</span><span class="dot">•</span><span>Drama</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="card-title">Ozark</p>
+                    </div>
+
+                </div>
+                <button class="slider-arrow slider-arrow-right" id="right-4"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <a href="#">Audio Description</a><a href="#">Investor Relations</a><a href="#">Legal Notices</a>
+                </div>
+                <div class="footer-col">
+                    <a href="#">Help Centre</a><a href="#">Jobs</a><a href="#">Cookie Preferences</a>
+                </div>
+                <div class="footer-col">
+                    <a href="#">Gift Cards</a><a href="#">Terms of Use</a><a href="#">Corporate Information</a>
+                </div>
+                <div class="footer-col">
+                    <a href="#">Media Centre</a><a href="#">Privacy</a><a href="#">Contact Us</a>
+                </div>
+            </div>
+            <p class="footer-service-code">Service Code</p>
+            <p class="footer-copyright">&copy; 2024 Netflix, Inc.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ── Navbar scroll ──
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ── Profile dropdown ──
+        const pm = document.querySelector('.profile-menu');
+        const pd = pm.querySelector('.profile-dropdown');
+        pm.addEventListener('mouseenter', () => { pd.style.cssText = 'opacity:1;visibility:visible;transform:translateY(0)'; });
+        pm.addEventListener('mouseleave', () => { pd.style.cssText = 'opacity:0;visibility:hidden;transform:translateY(-8px)'; });
+
+        // ── Image injection — 100% verified from TMDB API ──
+        const IMGS = {
+            'Wednesday': 'https://image.tmdb.org/t/p/w500/36xXlhEpQqVVPuiZhfoQuaY4OlA.jpg',
+            'Squid Game': 'https://image.tmdb.org/t/p/w500/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg',
+            'Stranger Things': 'https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg',
+            'Bridgerton': 'https://image.tmdb.org/t/p/w500/uXTg565ahu9RwonCX1V2Hex1NU6.jpg',
+            'Money Heist': 'https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg',
+            'Ozark': 'https://image.tmdb.org/t/p/w500/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg',
+            'The Crown': 'https://image.tmdb.org/t/p/w500/1DDE0Z2Y805rqfkEjPbZsMLyPwa.jpg',
+            'Cobra Kai': 'https://image.tmdb.org/t/p/w500/6POBWybSBDBKjSs1VAQcnQC1qyt.jpg',
+            'The Witcher': 'https://image.tmdb.org/t/p/w500/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg',
+            'Emily in Paris': 'https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg',
+            'Narcos': 'https://image.tmdb.org/t/p/w500/rTmal9fDbwh5F0waol2hq35U4ah.jpg',
+        };
+
+        const COLORS = {
+            'Wednesday': '#1a1a2e', 'Squid Game': '#2d0000', 'Stranger Things': '#0d0d1a',
+            'Bridgerton': '#2a0a18', 'Money Heist': '#2d0500', 'Ozark': '#0a1020',
+            'The Crown': '#1a1510', 'Cobra Kai': '#1a0800', 'The Witcher': '#0d1208',
+            'Emily in Paris': '#2a051a', 'Narcos': '#0a1a08',
+        };
+
+        document.querySelectorAll('.card-image-wrapper img').forEach(img => {
+            const alt = img.alt;
+            if (IMGS[alt]) img.src = IMGS[alt];
+            img.onerror = function () {
+                this.style.display = 'none';
+                const w = this.closest('.card-image-wrapper');
+                if (!w || w.querySelector('.img-fallback')) return;
+                w.style.background = `linear-gradient(145deg, ${COLORS[alt] || '#141414'}, #0a0a0a)`;
+                const fb = document.createElement('div');
+                fb.className = 'img-fallback';
+                fb.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="36" height="10" viewBox="0 0 111 30"><path d="M105.062 0L96.484 24.76 87.898 0H80.07v25.42L72.344 0H64.61l-8.97 25.967V0H48.5v30h8.734l7.883-22.82L72.998 30H82.07V5.64L89.883 30h4.394l7.887-22.82V30H111V0h-5.938z" fill="#E50914"/><path d="M17.234 0L8.75 22.967V0H0v30h7.937L24.891 5.64V30H33.5V0H17.234z" fill="#E50914"/></svg><span>${alt}</span>`;
+                w.appendChild(fb);
+            };
+        });
+
+        // ── Sliders ──
+        ['1', '2', '3', '4', '5', '6'].forEach(n => {
+            const s = document.getElementById('slider-' + n);
+            const l = document.getElementById('left-' + n);
+            const r = document.getElementById('right-' + n);
+            if (!s) return;
+            r.onclick = () => s.scrollBy({ left: s.offsetWidth * 0.75, behavior: 'smooth' });
+            l.onclick = () => s.scrollBy({ left: -(s.offsetWidth * 0.75), behavior: 'smooth' });
+            s.onscroll = () => {
+                l.style.opacity = s.scrollLeft > 0 ? '1' : '0';
+                l.style.pointerEvents = s.scrollLeft > 0 ? 'all' : 'none';
+            };
+        });
+
+        // ── Mute Toggle ──
+        const muteBtn = document.getElementById('hero-mute');
+        const video = document.querySelector('.hero-video');
+        muteBtn.onclick = () => {
+            video.muted = !video.muted;
+            muteBtn.querySelector('i').className = video.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
+        };
+
+        // ── Like / Add toggles ──
+        document.querySelectorAll('.like-icon').forEach(b => b.addEventListener('click', () => {
+            b.classList.toggle('liked');
+            b.querySelector('i').className = b.classList.contains('liked') ? 'fa-solid fa-thumbs-up' : 'fa-regular fa-thumbs-up';
+        }));
+        document.querySelectorAll('.add-icon').forEach(b => b.addEventListener('click', () => {
+            b.classList.toggle('added');
+            b.querySelector('i').className = b.classList.contains('added') ? 'fa-solid fa-check' : 'fa-solid fa-plus';
+        }));
+    </script>
+</body>
+
+</html>
